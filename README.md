@@ -1,16 +1,20 @@
 ## Hi there 👋
 
-<!--
-**Ericd71/Ericd71** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### I'm Eric Dürr Selvi (He/Him)
 
-Here are some ideas to get you started:
+🌐 **Languages:** Spanish (Native), Catalan (Native), English (Full professional proficiency), German (Professional working proficiency), French (Limited working proficiency)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+👨‍💻 **About Me**
+- 👀 Interested in Software Development and exploring new technological fields
+- 🌱 Currently learning new programming concepts, with future plans for AWS and SAP
+- 💞️ Looking to collaborate on open source projects and interesting software engineering initiatives
+- 🔭 Currently working on enhancing my portfolio with academic and personal projects for internship applications
+
+📫 **How to reach me:** [LinkedIn](https://www.linkedin.com/in/eric-dürr)
+
+### 🛠️ Technologies & Tools
+- **Programming Languages:** Python (including Data Mining libraries), Java, C, C++, HTML, CSS
+- **Development Tools:** Git, VS Code, CLion, PyCharm, Google Colaboratory, Jupyter Notebook
+- **Platforms:** Windows, macOS, Linux
+
+*Check out my pinned repositories below to see some of my work!*
